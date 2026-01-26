@@ -1,0 +1,7 @@
+0,2.10
+200
+Delete,0,IACSR 120,-11,38.5,0,1,0,0
+Delete,0,IACSR 120,11,38.5,0,1,0,0
+Do not delete,1,IACSR 240,-14,28.5,0,4,0.4,0
+Do not delete,2,IACSR 240,0,28.5,0,4,0.4,0
+Do not delete,3,IACSR 240,14,28.5,0,4,0.4,0

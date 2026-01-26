@@ -1,0 +1,10 @@
+0,1.1
+100
+Delete,0,AC 90,1.8,35.9,0,1,0,0
+Do not delete,1,TACSR 520,2.2,31,0,1,0,0
+Do not delete,2,TACSR 520,2.8,28.2,0,1,0,0
+Do not delete,3,TACSR 520,2.4,25.8,0,1,0,0
+Delete,0,AC 90,-1.8,35.9,0,1,0,0
+Do not delete,4,TACSR 520,-2.2,31,0,1,0,0
+Do not delete,5,TACSR 520,-2.8,28.2,0,1,0,0
+Do not delete,6,TACSR 520,-2.4,25.8,0,1,0,0

@@ -1,0 +1,10 @@
+0,2.10
+300
+Delete,0,IACSR 150,-14.5,79.5,0,1,0,0
+Delete,0,IACSR 150,14.5,79.5,0,1,0,0
+Do not delete,1,TACSR 410,-11.2,72.0,0,6,0.5,0
+Do not delete,2,TACSR 410,-11.6,57.5,0,6,0.5,0
+Do not delete,3,TACSR 410,-12.0,43.0,0,6,0.5,0
+Do not delete,4,TACSR 410,11.2,72.0,0,6,0.5,0
+Do not delete,5,TACSR 410,11.6,57.5,0,6,0.5,0
+Do not delete,6,TACSR 410,12.0,43.0,0,6,0.5,0

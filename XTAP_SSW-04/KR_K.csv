@@ -1,0 +1,10 @@
+0,1.20
+100
+Do not delete,1,ACSR 410,15.3,32.6,0,4,0.4,0
+Do not delete,2,ACSR 410,9.2,46.4,0,4,0.4,0
+Do not delete,3,ACSR 410,10.4,20.9,0,4,0.4,0
+Do not delete,4,ACSR 410,-15.3,32.6,0,4,0.4,0
+Do not delete,5,ACSR 410,-10.4,20.9,0,4,0.4,0
+Do not delete,6,ACSR 410,-9.2,46.4,0,4,0.4,0
+Delete,0,AC_type1 100,-7.6,60.5,0,1,0,0
+Delete,0,AC_type1 100,7.6,60.5,0,1,0,0

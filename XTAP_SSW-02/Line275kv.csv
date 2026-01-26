@@ -1,0 +1,10 @@
+0,1.20
+100
+Delete,0,KTACSR 120,6.7,52,0,1,0,0
+Delete,0,KTACSR 120,-6.7,52,0,1,0,0
+Do not delete,1,TACSR 410,6.3,43,0,4,0.5,0
+Do not delete,2,TACSR 410,6.7,35.4,0,4,0.5,0
+Do not delete,3,TACSR 410,7.1,27.8,0,4,0.5,0
+Do not delete,4,TACSR 410,-6.3,43,0,4,0.5,0
+Do not delete,5,TACSR 410,-6.7,35.4,0,4,0.5,0
+Do not delete,6,TACSR 410,-7.1,27.8,0,4,0.5,0
